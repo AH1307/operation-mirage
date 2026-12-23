@@ -8,7 +8,7 @@
 
 Un jeu de **[Zerguini Ahmed](https://github.com/AH1307)**
 
-### [Télécharger l'APK](https://github.com/AH1307/operation-mirage/releases/latest)
+### [Télécharger l'APK (version 1.1)](https://github.com/AH1307/operation-mirage/raw/main/operation-mirage-1.1.apk)
 
 Gratuit · Hors ligne · Sans publicité · Sans compte · Moins de 1 Mo
 
@@ -43,7 +43,7 @@ Une armée de machines s'est emparée de la ville. Nour, Ziri et Lina la reprenn
 
 ## Installer
 
-1. Ouvre la page [Releases](https://github.com/AH1307/operation-mirage/releases/latest) et télécharge le fichier `.apk`.
+1. Télécharge [operation-mirage-1.1.apk](https://github.com/AH1307/operation-mirage/raw/main/operation-mirage-1.1.apk).
 2. Ouvre-le sur ton téléphone et autorise l'installation depuis cette source.
 3. Joue !
 
@@ -60,6 +60,12 @@ Il faut Android 7.0 ou plus récent, avec Android System WebView à jour. Un ave
 | Agir (ouvrir, tourner, réparer) | Bouton blanc, près d'un objet |
 
 Le jeu rame ? Dans Réglages, mets « Éclairage » sur « Réduit ».
+
+<details><summary>Vérifier le fichier</summary>
+
+SHA-256 : `cedd87165db6068e8b5064ae69e3af9c9cacb8ccf03fcb4165e0c75ea7bdad5a`
+
+</details>
 
 ## Un avis, un problème ?
 
