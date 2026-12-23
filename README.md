@@ -8,9 +8,9 @@
 
 Un jeu de **[Zerguini Ahmed](https://github.com/AH1307)**
 
-### [Télécharger l'APK (version 1.1)](https://github.com/AH1307/operation-mirage/raw/main/operation-mirage-1.1.apk)
+### [Télécharger l'APK (version 2.0)](https://github.com/AH1307/operation-mirage/raw/main/operation-mirage-2.0.apk)
 
-Gratuit · Hors ligne · Sans publicité · Sans compte · Moins de 1 Mo
+Gratuit · Jouable hors ligne · Jusqu'à 3 joueurs · Sans publicité · Sans compte · Moins de 1 Mo
 
 <img src="captures/home.jpg" alt="Écran d'accueil" width="820">
 
@@ -27,6 +27,10 @@ Une armée de machines s'est emparée de la ville. Nour, Ziri et Lina la reprenn
 | ![Combat dans les faubourgs](captures/m1.jpg) | ![Sauvetage de Ziri](captures/m3.jpg) |
 | ![Énigme des miroirs](captures/m7.jpg) | ![Combat contre le Mirage](captures/m8.jpg) |
 
+| Salon entre amis | Survie à 3 |
+|---|---|
+| ![Salon de la partie](captures/salon.jpg) | ![Survie à plusieurs](captures/survie.jpg) |
+
 ![Choix du personnage](captures/brief.jpg)
 
 ## Le jeu
@@ -41,13 +45,22 @@ Une armée de machines s'est emparée de la ville. Nour, Ziri et Lina la reprenn
 | **Ziri**, colosse | Fusil à pompe | Renvoie les tirs ennemis | Après la mission 3 |
 | **Lina**, ingénieure | Arc électrique | Pirate les machines et les portes | Après la mission 4 |
 
+## Jouer entre amis
+
+Le mode **Survie** se joue seul, à 2 ou à 3 : des vagues sans fin, 3 cartes, et les trois personnages disponibles dès le départ.
+
+- **En ligne :** un joueur crée la partie et donne son code à 4 chiffres. Les autres touchent « Entrer un code ».
+- **En local :** tout le monde sur le même Wi-Fi ou le même partage de connexion. Un joueur crée la partie, les autres touchent « Chercher une partie ».
+
+Un équipier est à terre ? Reste près de lui pour le relever. Tous les joueurs doivent avoir la même version du jeu.
+
 ## Installer
 
-1. Télécharge [operation-mirage-1.1.apk](https://github.com/AH1307/operation-mirage/raw/main/operation-mirage-1.1.apk).
+1. Télécharge [operation-mirage-2.0.apk](https://github.com/AH1307/operation-mirage/raw/main/operation-mirage-2.0.apk).
 2. Ouvre-le sur ton téléphone et autorise l'installation depuis cette source.
 3. Joue !
 
-Il faut Android 7.0 ou plus récent, avec Android System WebView à jour. Un avertissement de Play Protect est possible, car le jeu ne vient pas du Play Store. La seule permission demandée est la vibration.
+Il faut Android 7.0 ou plus récent, avec Android System WebView à jour. Un avertissement de Play Protect est possible, car le jeu ne vient pas du Play Store. Permissions demandées : la vibration, et l'accès au réseau pour les parties entre amis. En ligne, le serveur transmet le nom choisi par le joueur et les actions de jeu, sans les enregistrer.
 
 ## Commandes
 
@@ -63,7 +76,7 @@ Le jeu rame ? Dans Réglages, mets « Éclairage » sur « Réduit ».
 
 <details><summary>Vérifier le fichier</summary>
 
-SHA-256 : `cedd87165db6068e8b5064ae69e3af9c9cacb8ccf03fcb4165e0c75ea7bdad5a`
+SHA-256 : `89e34a279ca6566aa684eaf97e659d13953359926c82b84aedb87927e67e00ec`
 
 </details>
 
